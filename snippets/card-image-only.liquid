@@ -1,0 +1,21 @@
+{% if card_product.featured_media %}
+  <div class="card-wrapper product-card-wrapper">
+    <div class="card card--media">
+      <div class="card__inner ratio" style="--ratio-percent: {{ 1 | divided_by: card_product.featured_media.aspect_ratio | times: 100 }}%;">
+        <div class="card__media">
+          <div class="media media--transparent">
+            <a href="{{ card_product.url }}">
+              <img
+                src="{{ card_product.featured_media | image_url: width: 600 }}"
+                alt="{{ card_product.featured_media.alt | escape }}"
+                loading="lazy"
+                width="{{ card_product.featured_media.width }}"
+                height="{{ card_product.featured_media.height }}"
+              >
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+{% endif %}
