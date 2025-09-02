@@ -126,6 +126,15 @@
             >
               {{ block.settings.heading }}
             </h2>
+            <h2 class="banner__heading {{ section.settings.heading_size }}">
+  {{ section.settings.heading | escape }}
+</h2>
+<p class="banner__paragraph">
+    Discover Joy: Your Ultimate Holiday Gift Destination. <br>
+  Explore our curated selection 
+  and find the perfect gifts <br>
+  to delight your loved ones this holiday season.
+</p>
           {%- when 'text' -%}
             <div class="banner__text rte {{ block.settings.text_style }}" {{ block.shopify_attributes }}>
               <p>{{ block.settings.text }}</p>
@@ -165,6 +174,12 @@
     </div>
   </div>
 </div>
+
+
+<h2 class="custom-banner-end">
+  SUSTAINABLE, ETHICALLY MADE CLOTHES IN SIZES XXS TO 6X
+</h2>
+
 
 {% schema %}
 {

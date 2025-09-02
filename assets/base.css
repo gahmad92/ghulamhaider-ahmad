@@ -3595,3 +3595,95 @@ details-disclosure > details {
     transform: translateX(100%) scaleX(0);
   }
 }
+
+
+
+
+
+/* yaha se apna kam shurur */
+/* Styling and positioning the "Shop all" button */
+.banner__buttons .button--secondary {
+  background-color: #000000 !important; /* Black background */
+  color: #FFFFFF !important; /* White text */
+}
+.banner__buttons .button--secondary:hover {
+  background-color: #333333 !important; /* Slightly lighter black for hover effect */
+  color: #FFFFFF !important; /* Maintain white text on hover */
+}
+
+/* Styling and positioning the banner heading ("The Gift Guide") */
+.banner__heading {
+  color: #000000 !important;
+  font-weight: 575 !important;
+  font-size: 75px !important;
+  margin-bottom: 50px !important; /* spacing from below */
+  margin-left: 0 !important;      /* reset any left margin */
+  padding-left: 0 !important;     /* reset any left padding */
+  transform: translateX(-100px);   /* move it 20px further left */
+}
+
+/* Align both heading and buttons to the bottom left */
+.banner__content {
+  align-items: flex-end !important; /* Align content to the bottom */
+  justify-content: flex-start !important; /* Left-align horizontally */
+  text-align: left !important; /* Left-align text */
+  padding-left: 20px !important; /* Spacing from the left edge */
+  padding-bottom: 60px !important; /* Increase distance from bottom */
+}
+
+/* Mobile adjustments for responsiveness */
+@media (max-width: 749px) {
+  .banner__heading {
+    color: #000000 !important; /* Black color for mobile */
+    font-weight: 575 !important; /* Font weight of 575 for mobile */
+    font-size: 40px !important; /* Smaller font size for mobile */
+  }
+  .banner__content {
+    align-items: flex-end !important; /* Bottom-align on mobile */
+    justify-content: flex-start !important; /* Left-align horizontally */
+    text-align: left !important; /* Left-align text */
+    padding-left: 15px !important; /* Smaller left padding for mobile */
+    padding-bottom: 15px !important; /* Smaller bottom padding for mobile */
+  }
+}
+
+/* Buttons flush left */
+.banner__buttons {
+  display: flex !important;
+  justify-content: flex-start !important; /* Push to left */
+  align-items: flex-start !important; /* Align top if multiple buttons */
+  margin-left: 0 !important; /* Remove any auto centering */
+  padding-left: 0 !important; /* No padding pushing them in */
+  transform: translateX(-85px);    
+}
+.banner {
+  background-color: #ffffff !important; /* Pure white */
+}
+
+
+
+.banner__paragraph {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #333;
+  margin: 15px 0;
+  max-width: 600px;
+   display: flex;
+  flex-direction: column; /* stack each span vertically */
+  text-align: justify;
+  
+  transform: translateX(-85px);   
+}
+
+
+.custom-banner-end {
+  font-size: 16px;      /* Huge text size */
+  font-weight: 400;      /* Normal weight */
+  text-align: center;    /* Center the text */
+  display: flex;         /* Use flexbox to center */
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;        /* Center block horizontally */
+  width: 100%;
+  background-color: #F5F5F5;
+}
